@@ -1,6 +1,6 @@
 ---
 type: doc
-updated: 2026-07-04
+updated: 2026-11-29
 ---
 
 # Changelog
@@ -10,6 +10,12 @@ All notable changes to mlx-audio-swift are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.10.1] - 2026-11-29
+
+### Changed
+
+- **mlx-swift-lm floor raised 3.32.3 -> 3.33.0, mlx-swift floor 0.32.3 -> 0.33.0**: mlx-swift-lm 3.33.0 makes `makePromptCache(model:parameters:)` throwing (and requires mlx-swift 0.33). The three call sites in `CSMModel.swift` (`resetCaches()` and the decoder reset in the generation path) already use `try?`, because a nil cache is already handled there (`as? [KVCacheSimple]` optional properties); raising the floor guarantees no older, non-throwing version is resolved. v0.10.0 (floor 3.31.3) does not build against 3.33.0 without this.
 
 ## [0.10.0] - 2026-07-04
 
