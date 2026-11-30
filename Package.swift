@@ -35,9 +35,9 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/ml-explore/mlx-swift.git",
-            .upToNextMajor(from: "0.32.3")),
+            .upToNextMajor(from: "0.33.0")),
         .package(url: "https://github.com/ml-explore/mlx-swift-lm.git",
-            .upToNextMajor(from: "3.32.3")),
+            .upToNextMajor(from: "3.33.0")),
         // swift-tokenizers ships the Hugging Face Rust `tokenizers` crate as a
         // binary backend (an SE-0482 `staticLibrary` artifactbundle since
         // 0.7.x; an XCFramework in 0.5.x). 0.6.x briefly had an Xcode module-map
