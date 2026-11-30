@@ -49,7 +49,7 @@ let package = Package(
         // docs/TODO_TOKENIZERS_0_6_MIGRATION.md). Requires Swift 6.2 / Xcode 26.
         .package(url: "https://github.com/DePasqualeOrg/swift-tokenizers.git",
             .upToNextMinor(from: "0.7.4")),
-        .package(url: "https://github.com/intrusive-memory/SwiftAcervo.git", .upToNextMajor(from: "0.25.0")),
+        .package(url: "https://github.com/intrusive-memory/SwiftAcervo.git", .upToNextMajor(from: "0.26.0")),
         .package(url: "https://github.com/apple/swift-numerics",
             .upToNextMajor(from: "1.1.1")),
         .package(url: "https://github.com/apple/swift-collections.git",
